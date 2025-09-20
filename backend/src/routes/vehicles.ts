@@ -41,7 +41,7 @@ router.get('/available', async (req, res) => {
 			],
 		}).select('vehicleId');
 
-		const conflictedIds = new Set(conflicts.map((c) => String(c.vehicleId)));
+		const conflictedIds = new Set(conflicts.map((c: any) => String(c.vehicleId)));
 		const available = candidates.filter((v) => !conflictedIds.has(String(v._id)));
 
 		return res.json({ estimatedRideDurationHours, vehicles: available });
@@ -51,6 +51,8 @@ router.get('/available', async (req, res) => {
 });
 
 export default router;
+
+
 
 
 
