@@ -61,7 +61,6 @@ export default function AddVehiclePage() {
 				<aside className="sidebar">
 					<div className="title">Dashboard</div>
 					<div className="menu">
-						<Link to="/" className={location.pathname === '/' ? 'active' : ''}><HomeIcon /> Home</Link>
 						<Link to="/search" className={location.pathname === '/search' ? 'active' : ''}><SearchIcon /> Search & Book</Link>
 						<Link to="/add-vehicle" className={location.pathname === '/add-vehicle' ? 'active' : ''}><TruckIcon /> Add Vehicle</Link>
 					</div>

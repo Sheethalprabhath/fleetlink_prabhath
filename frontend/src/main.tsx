@@ -4,10 +4,9 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './index.css'
 import AddVehiclePage from './pages/AddVehiclePage'
 import SearchBookPage from './pages/SearchBookPage'
-import HomePage from './pages/HomePage'
 
 const router = createBrowserRouter([
-	{ path: '/', element: <HomePage /> },
+	{ path: '/', element: <SearchBookPage /> },
 	{ path: '/search', element: <SearchBookPage /> },
 	{ path: '/add-vehicle', element: <AddVehiclePage /> },
 ])
